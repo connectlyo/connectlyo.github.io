@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://connectlyo.github.io/sitemap-index.xml
+Sitemap: https://connectlyo.github.io/sitemap.xml
